@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Medicare Data Analysis | Jean's Journal</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+
+<body>
+
+    <nav>
+        <a class="logo" href="../index.html">Jean's Journal ✿</a>
+        <a href="../index.html#projects">← Back to Projects</a>
+    </nav>
+
+    <main class="project-detail">
+
+        <span class="category">Healthcare Data Analytics</span>
+
+        <h1>Medicare Cardiac Monitoring Analysis</h1>
+
+        <p class="project-summary">
+            Exploring geographic variations in Medicare
+            payments and cardiac monitoring services.
+        </p>
+
+        <div class="skill-list">
+            <span>Python</span>
+            <span>Pandas</span>
+            <span>NumPy</span>
+            <span>Matplotlib</span>
+        </div>
+
+        <section>
+            <h2>Overview</h2>
+            <p>
+                This project analyzes publicly available Medicare
+                data to explore healthcare utilization and payment
+                patterns across the United States.
+            </p>
+        </section>
+
+        <section>
+            <h2>Research Questions</h2>
+
+            <ul>
+                <li>How do Medicare payments vary across states?</li>
+                <li>How does the place of service relate to payment amounts?</li>
+                <li>What geographic patterns can be identified?</li>
+            </ul>
+        </section>
+
+        <section>
+            <h2>Data & Methods</h2>
+
+            <ul>
+                <li>Data cleaning and preprocessing</li>
+                <li>Exploratory data analysis</li>
+                <li>Weighted average payment calculations</li>
+                <li>Correlation analysis</li>
+                <li>Data visualization</li>
+            </ul>
+        </section>
+
+<section>
+    <h2>Results & Insights</h2>
+
+    <h3>1. Cardiac Monitoring Service Mix</h3>
+
+    <figure class="project-figure">
+        <img src="../images/projects/service_mix_top10.png"
+             alt="Cardiac monitoring service mix by state">
+
+        <figcaption>
+            Figure 1. Distribution of selected cardiac monitoring
+            services across states.
+        </figcaption>
+    </figure>
+
+    <p>
+        HCPCS 93298 accounts for approximately 90% or more
+        of the selected monitoring services across the states shown.
+    </p>
+
+
+    <h3>2. Geographic Payment Differences</h3>
+
+    <figure class="project-figure">
+        <img src="../images/projects/payment_gap_top10_93298.png"
+             alt="Medicare payment gap by geographic area">
+
+        <figcaption>
+            Figure 2. Office versus facility payment gaps for HCPCS 93298.
+        </figcaption>
+    </figure>
+
+    <p>
+        Massachusetts showed the largest payment gap ($56.04),
+        followed by New York ($55.89) and New Jersey ($55.46).
+    </p>
+
+
+    <h3>3. Service Volume and Payment</h3>
+
+    <figure class="project-figure">
+        <img src="../images/projects/volume_vs_payment_93298.png"
+             alt="Relationship between service volume and Medicare payment">
+
+        <figcaption>
+            Figure 3. Service volume versus weighted average
+            Medicare payment.
+        </figcaption>
+    </figure>
+
+    <p>
+        Higher-volume geographic areas tend to have higher
+        weighted average payments, although substantial variation
+        exists among lower-volume areas.
+    </p>
+
+</section>
+<section>
+    <h2>Source Code</h2>
+
+    <p>Explore the full analysis and Python notebook on GitHub.</p>
+
+    <a class="button"
+       href="https://github.com/LiangJing-web/medicare-cardiac-monitoring-analysis"
+       target="_blank"
+       rel="noopener noreferrer">
+        View on GitHub ↗
+    </a>
+</section>
+    </main>
+
+</body>
+</html>
